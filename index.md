@@ -33,6 +33,10 @@ grid_navigation:
       excerpt: Follow our specific guidelines for a speedy replication
       cta: Read more
       url: '/package-howto/'
+    - title: Self-certify your package with SIVACOR
+      excerpt: Run your code on an independent server before you submit, to speed up the review process.
+      cta: Read more
+      url: '/sivacor/'
     - title: Submitting packages to Zenodo
       excerpt: After preparing the package, learn how to deposit it to the Review's repository.
       cta: Read more
@@ -64,4 +68,5 @@ grid_navigation:
 
 - We check that you have thoroughly described the data you used, how to obtain it, and that you included it in the package following our [Data and Code Availability Policy](/policy/)
 - We check that your code runs and produces the same output as in the manuscript you submitted. This includes tables, figures, and numerical output reported in the text of the paper, when those numbers do not appear in a table or figure.
+- We encourage you to try [package certification with SIVACOR](/sivacor/) to catch problems before we do and speed up the review process.
 - We then accept your replication package into our [Zenodo community&#39;s archive](https://zenodo.org/communities/restud-replication/).
