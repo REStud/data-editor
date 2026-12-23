@@ -22,6 +22,14 @@ page_nav:
 
 After your paper has been accepted (or sometimes during the revision process), you will be asked by the Managing Editor to submit your replication package. To ensure a speedy replication review, please follow the instructions below. If you have any questions about the submission process, please contact the [Data Editor]({{ site.baseurl }}/editor/).
 
+<div class="callout callout--success" markdown="1">
+**Self-certify your package with SIVACOR to speed up the review process**
+
+Before you submit, you can run your package on [SIVACOR](https://sivacor.org), an independent server that checks that your code runs and returns a signed copy of the package. You catch problems before we do. Certification is optional, and works with Stata, R, MATLAB, and Julia.
+
+[See how to certify your package]({{ site.baseurl }}/sivacor/)
+</div>
+
 ## What to include in your replication package
 
 Please prepare the replication package and write its README and the code with **"computational empathy"**; that is, try to make the replicator's job easier by avoiding unnecessary steps. Imagine a trained computational scientist trying to reproduce your work, and give as specific instructions as you can. *Consider that the replicator may not be familiar with your data, your software, and may not use the same hardware or operating system as you.*
@@ -103,6 +111,6 @@ These are not strict requirements, but we recommend following them and may ask f
 
 ## Upload your replication package to Zenodo
 
-Once your package and README are ready, upload them to the Review's Zenodo community. Do not publish the Zenodo record at this stage (Zenodo makes it difficult to remove published records). The record will be visible only to you and to us when you submit it to our community.
+Once your package and README are ready, consider [certifying the package with SIVACOR]({{ site.baseurl }}/sivacor/) to speed up the process. Then upload them to the Review's Zenodo community. Do not publish the Zenodo record at this stage (Zenodo makes it difficult to remove published records). The record will be visible only to you and to us when you submit it to our community.
 
 Step-by-step instructions — including how to upload the first version and how to submit revised versions — are on the [Uploading to Zenodo]({{ site.baseurl }}/zenodo/) page.

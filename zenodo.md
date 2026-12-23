@@ -20,6 +20,12 @@ page_nav:
 
 The Review uses [zenodo.org](https://zenodo.org/communities/restud-replication/?page=1&size=20), a research data repository maintained by CERN, to store and share replication materials. This page explains how to upload and submit your replication package. For what the package and README must contain, see the [guidance]({{ site.baseurl }}/package-howto/) page.
 
+<div class="callout callout--success" markdown="1">
+**Have you certified your package with SIVACOR?**
+
+We like self-certified packages! [See how it works]({{ site.baseurl }}/sivacor/). If your package is already certified, skip step 1 below and upload the "Replicated Package" ZIP exactly as you downloaded it from SIVACOR, with the README as a separate file.
+</div>
+
 # Uploading the first version of your replication package
 
 You are responsible for creating a Zenodo record and uploading your package to it. Please note that the Data Editor never modifies a Zenodo record's content. The package will remain in draft status and will not be visible until the Data Editor accepts it into the REStud community.
@@ -60,6 +66,7 @@ In case you are asked to make changes to your replication package, follow these 
 
 1. Go to the Zenodo entry you have created
 2. Remove the old ZIP archive and README, and upload the new ones; edit metadata if necessary.
+   If your package was certified with SIVACOR, please [certify the new version]({{ site.baseurl }}/sivacor/) too.
 3. Update the Publication date field to the current date (important: we use it to detect the package has changed)
 4. Notify the data editor in your response to the revision request.
 
