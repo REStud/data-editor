@@ -103,6 +103,8 @@ Listing a file in `.sivacorignore` keeps it out of the certified package, but th
 5. **Compare the output with your paper.** If something differs, fix the package and run it again.
 6. **Download the "Replicated Package" ZIP file right away.** SIVACOR deletes it after 14 days, or as soon as you start a new run. Submit it to Zenodo following [our instructions]({{ site.baseurl }}/zenodo/).
 
+For a working example, see our [test package on GitHub](https://github.com/andreamoro-git/TestSivacor): a small Stata package with simulated data, one file of which is treated as confidential and excluded with `.sivacorignore`.
+
 For help with a run, see the [SIVACOR documentation](https://docs.sivacor.org/) or write to [support@sivacor.org](mailto:support@sivacor.org).
 
 # What to submit to us
